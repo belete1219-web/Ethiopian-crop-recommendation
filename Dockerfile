@@ -3,7 +3,7 @@
 #   docker run --rm -p 8000:8000 crop-api:1.0          -> http://localhost:8000/docs
 # To keep the prediction log outside the container:
 #   docker run --rm -p 8000:8000 -v "$(pwd)/logs:/app/logs" crop-api:1.0
-FROM python:3.12-slim
+FROM python:3.15-slim
 
 WORKDIR /app
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
